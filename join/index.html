@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>P-Test Cal — הצטרפות לבדיקה</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; margin: 0; padding: 24px 18px; background: #f6f7f9; color: #1b1f24; }
+  main { max-width: 440px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 14px; }
+  p { font-size: 17px; line-height: 1.5; margin: 10px 0; }
+  a.step { display: block; margin: 14px 0; padding: 16px 14px; border-radius: 12px; background: #1a73e8; color: #fff; text-decoration: none; font-size: 18px; text-align: center; }
+  a.step.two { background: #188038; }
+  .need { color: #5f6368; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>P-Test Cal — הצטרפות לבדיקה</h1>
+  <p>שני צעדים, לפי הסדר:</p>
+  <a class="step" href="https://groups.google.com/g/simplecal-testers" target="_blank" rel="noopener">1. הצטרפות לקבוצת הבודקים</a>
+  <a class="step two" href="https://play.google.com/apps/testing/com.mdmint.simplecal.test" target="_blank" rel="noopener">2. הצטרפות לבדיקה והתקנה מ-Google Play</a>
+  <p class="need">צריך חשבון Google בטלפון אנדרואיד.</p>
+</main>
+<script>
+  // The token rides after the # — a part of an address no server and no link preview is sent. Every opening is told once (his «Log every
+  // opening»); the steps stand whatever the answer. The browser keeps nothing: the same person opens the link again for step 2.
+  (function () {
+    var m = /^#t=([A-Za-z0-9_-]{16}\.[0-9a-f]{32})$/.exec(location.hash || "");
+    if (!m) return;
+    try {
+      fetch("https://script.google.com/macros/s/AKfycbwOd3hB4Fmv-SL0keYWpekw6-VChZHwHPyt3tQi6i3KPFpH6mm_J26zx4seMbZy9MJh/exec", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ action: "linkOpened", token: m[1], rid: "link-" + Date.now().toString(36) }) }).catch(function () {});
+    } catch (e) {}
+  })();
+</script>
+</body>
+</html>
