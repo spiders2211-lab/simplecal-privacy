@@ -24,14 +24,16 @@ h1 { font-size: 1.5rem; margin-top: 2rem; } h2 { font-size: 1.1rem; margin-top: 
 <li>בדיקה בכל פתיחה של האפליקציה, אל השרת של מפתח האפליקציה: מספר העוסק, שם העסק ומזהה אקראי של הטלפון. וגם קודי תקלה קצרים עם מספר העוסק.</li>
 <li>בכל פתיחה של האפליקציה הבדיקה שולחת גם את גרסת האפליקציה ואת סוג הטלפון (אנדרואיד או iOS); השרת שומר אותם לכל טלפון, עם היום הראשון והאחרון שבו נראה, ומוחק אותם עם מחיקת החשבון.</li>
 <li>בקשת מחיקת חשבון, אל השרת של מפתח האפליקציה.</li>
+<li>בגרסת הבטא, כשמתג הדוחות פועל, הבדיקה בפתיחה שולחת גם כמה פעמים נפתח כל מסך ונעשתה כל פעולה: שמות ומספרים בלבד, בלי שום דבר שהקלדתם.</li>
 <li>עם מפתח מורנינג בטלפון: פניות אל חשבון מורנינג שלכם, במפתח שלכם.</li>
 <li>מסמכים שאתם שולחים אל מורנינג יוצאים עם פרטי הלקוחות שבהם, ותמונת הוצאה שבחרתם לשלוח עולה לאחסון של מורנינג</li>
 <li>דוחות קריסה ושימוש, רק כשהמתג שלהם דלוק (סעיף 5).</li>
 <li>מייל שאתם שולחים מאפליקציית המייל שלכם: מסמכים, עותק אליכם, תמונת צ׳ק, פנייה למפתח האפליקציה.</li>
+<li>הודעת WhatsApp שאתם שולחים אל מפתח האפליקציה: מה שכתבתם, ובגרסת הבטא גם מספר הגרסה.</li>
 </ul>
 <p>שום דבר אחר אינו יוצא מהטלפון. החישובים נעשים בטלפון. כל מה שיוצא מהטלפון אל השרת של מפתח האפליקציה, אל מורנינג ואל שירות דוחות הקריסה עובר בחיבור מוצפן (HTTPS).</p>
-<h2>5. דוחות קריסה ושימוש — רק אם הפעלת אותם</h2>
-<p>המטרה: לתקן תקלות. נשלחים: דוח קריסה ומועד פתיחת האפליקציה, עם דגם הטלפון ומזהה אקראי של ההתקנה, ושמות הצעדים האחרונים בשליחת ההרשמה ובהפקת מסמך, בלי שום ערך. לעולם לא נשלחים: סכומים, שמות, מספרי עוסק וכתובות מייל; הם מוסרים מכל דוח לפני שהוא יוצא. מזהה הפרסום כבוי. הנמען: שירות חיצוני לדוחות קריסה. הדוחות כבויים עד שתפעיל אותם, במסך ההרשמה או בהגדרות. אפשר לכבות אותם במסך ההרשמה או בהגדרות, בכל עת, וכיבוי אינו משנה דבר אחר באפליקציה.</p>
+<h2>5. דוחות קריסה ושימוש — רק כשהמתג שלהם פועל</h2>
+<p>המטרה: לתקן תקלות. נשלחים: דוח קריסה ומועד פתיחת האפליקציה, עם דגם הטלפון ומזהה אקראי של ההתקנה, ושמות הצעדים האחרונים בשליחת ההרשמה ובהפקת מסמך, בלי שום ערך. לעולם לא נשלחים: סכומים, שמות, מספרי עוסק וכתובות מייל; הם מוסרים מכל דוח לפני שהוא יוצא. מזהה הפרסום כבוי. הנמען: שירות חיצוני לדוחות קריסה. הדוחות כבויים עד שתפעילו אותם, במסך ההרשמה או בהגדרות; בגרסת הבטא הם פועלים מההרשמה. אפשר לכבות אותם בהגדרות, בכל עת, וכיבוי אינו משנה דבר אחר באפליקציה.</p>
 <h2>6. איפה המידע נשמר</h2>
 <p>פרטי ההרשמה נשמרים בחשבון גוגל של מפתח האפליקציה. דוחות הקריסה והשימוש נשמרים בשירות דוחות הקריסה. השרתים של השירותים האלה נמצאים מחוץ לישראל.</p>
 <h2>7. הזכויות שלכם</h2>
@@ -41,7 +43,7 @@ h1 { font-size: 1.5rem; margin-top: 2rem; } h2 { font-size: 1.1rem; margin-top: 
 <li>מחיקת כל הנתונים מהטלפון אפשרית תמיד, מההגדרות. היא מוחקת את כל מה שבטלפון, וגם את מפתח מורנינג שבו, מלבד מזהה הטלפון, שנשמר כדי שהטלפון לא ייחשב מכשיר חדש. היא אינה נוגעת במורנינג</li>
 <li>מחיקת חשבון מוחקת קודם את הרשומה שלכם בשרת של מפתח האפליקציה, ורק אחרי אישור השרת את הנתונים שבטלפון. מפתח האפליקציה מקבל הודעת מייל על כל מחיקה. מספר עוסק שנחסם נשאר חסום גם אחרי מחיקה. אפשר לבקש מחיקת חשבון גם בלי האפליקציה, במייל אל <a href="mailto:office@mdm-int.com">office@mdm-int.com</a> ומפתח האפליקציה מוחק אותו בעצמו.</li>
 <li>אחרי מחיקת חשבון, התיקייה של המספר בדרייב של מפתח האפליקציה עוברת לאשפה ונמחקת ממנה אחרי 7 ימים; דוחות הקריסה נשמרים בשירות דוחות הקריסה לפי תקופת השמירה שלו.</li>
-<li>פרטי ההרשמה נשמרים כל עוד החשבון קיים. קודי התקלה ומונה הבדיקות היומי נשמרים 90 יום, ונמחקים מיד עם מחיקת החשבון. עותק שבועי של הגיליון נשמר 7 ימים ואחר כך עובר לאשפה של הדרייב, שבה הוא נשאר עד 30 ימים; לכן שורה של חשבון שנמחק יכולה להישאר בעותק כזה עד 37 ימים. הודעות המייל שמפתח האפליקציה מקבל על ההרשמה, על תקלה ועל המחיקה נשמרות בתיבת המייל שלו, והוא מוחק אותן בעצמו אחרי מחיקת החשבון. הודעה על הרשמה שנדחתה כי מספר העוסק עוד לא ברשימת המוזמנים מגיעה אליו עם השם, מספר העוסק, המייל והטלפון, והוא מוחק אותה בעצמו תוך 30 ימים.</li>
+<li>פרטי ההרשמה נשמרים כל עוד החשבון קיים. קודי התקלה ומונה הבדיקות היומי נשמרים 90 יום, ונמחקים מיד עם מחיקת החשבון. עותק שבועי של הגיליון נשמר 7 ימים ואחר כך עובר לאשפה של הדרייב, שבה הוא נשאר עד 30 ימים; אין בו פרטי הרשמה, טלפונים או קודי תקלה, ומספר עוסק שנחסם נשאר בו. הודעות המייל שמפתח האפליקציה מקבל על ההרשמה, על תקלה ועל המחיקה נשמרות בתיבת המייל שלו, והוא מוחק אותן בעצמו אחרי מחיקת החשבון. הודעה על הרשמה שנדחתה כי מספר העוסק עוד לא ברשימת המוזמנים מגיעה אליו עם השם, מספר העוסק, המייל והטלפון, והוא מוחק אותה בעצמו תוך 30 ימים.</li>
 </ul>
 <h2>9. יצירת קשר</h2>
 <p>שורת יצירת הקשר בהגדרות פותחת את אפליקציית המייל שלכם עם הודעה למפתח האפליקציה, בלי קבצים ובלי נתונים שלכם; מתחת להודעת תקלה היא מוסיפה לנושא רק את קוד התקלה. דבר אינו נשלח עד שאתם שולחים מאפליקציית המייל.</p>
@@ -64,14 +66,16 @@ h1 { font-size: 1.5rem; margin-top: 2rem; } h2 { font-size: 1.1rem; margin-top: 
 <li>A check at every launch, to the developer's server: the business number, the business name and a random id of the phone. Also short fault codes with the business number.</li>
 <li>At each start the launch check also sends the app's version and the kind of phone (Android or iOS); the server keeps them for each phone, with the first and the last day it was seen, and erases them when the account is deleted.</li>
 <li>An account-deletion request, to the developer's server.</li>
+<li>In the beta, while the reports' switch is on, the launch check also sends how many times each screen was opened and each action was taken: names and counts only, nothing you typed.</li>
 <li>With a Morning key: calls to your own Morning account, with your key.</li>
 <li>Documents you send to Morning go with their clients' details, and an expense picture you choose to send is uploaded to Morning's storage.</li>
 <li>Crash and usage reports, only while their switch is on (section 5).</li>
 <li>Email you send from your own mail app: documents, a copy to yourself, a cheque's picture, a message to the developer.</li>
+<li>A WhatsApp message you send to the developer: what you wrote and, in the beta, the app's version.</li>
 </ul>
 <p>Nothing else leaves the phone. Calculations run on the phone. Everything that leaves the phone for the developer's server, Morning or the crash-report service travels over an encrypted connection (HTTPS).</p>
-<h2>5. Crash and usage reports — only if you switch them on</h2>
-<p>The purpose: to fix faults. Sent: a crash report, and when the app opens, with the phone's model and a random id of the installation, and the names of the last steps of the sign-up's send and of issuing a document, never a value. Never sent: amounts, names, business numbers and email addresses; they are stripped from every report before it leaves. The advertising ID is off. The recipient: an outside crash-report service. The reports are off until you switch them on, on the sign-up screen or in settings. You can switch them off on the sign-up screen or in settings, at any time, and switching them off changes nothing else in the app.</p>
+<h2>5. Crash and usage reports — only while their switch is on</h2>
+<p>The purpose: to fix faults. Sent: a crash report and the time the app was opened, with the phone's model and a random id of the installation, and the names of the last steps of the sign-up's send and of issuing a document, never a value. Never sent: amounts, names, business numbers and email addresses; they are stripped from every report before it leaves. The advertising ID is off. The recipient: an outside crash-report service. The reports are off until you switch them on, on the sign-up screen or in settings; in the beta they are on from the sign-up. You can switch them off in settings, at any time, and switching them off changes nothing else in the app.</p>
 <h2>6. Where the data is kept</h2>
 <p>The sign-up details are kept in the developer's Google account. Crash and usage reports are kept by the crash-report service. These services' servers are outside Israel.</p>
 <h2>7. Your rights</h2>
@@ -81,7 +85,7 @@ h1 { font-size: 1.5rem; margin-top: 2rem; } h2 { font-size: 1.1rem; margin-top: 
 <li>Erasing all the phone's data is always possible, from settings. It removes everything on the phone, the Morning key included, except the phone's id, kept so the phone is not counted as a new one. It does not touch Morning.</li>
 <li>Deleting the account removes your record on the developer's server first, and the phone's data only once the server confirms. The developer gets an email on every deletion. A blocked business number stays blocked after deletion. You can also ask for the account's deletion without the app, by email to <a href="mailto:office@mdm-int.com">office@mdm-int.com</a>, and the developer deletes it himself.</li>
 <li>After an account is deleted, the number's folder in the developer's Drive goes to the trash and is removed from it after 7 days; crash reports are kept by the crash-report service for its own retention period.</li>
-<li>The sign-up details are kept as long as the account exists. Fault codes and the daily count of checks are kept 90 days, and are removed at once when the account is deleted. A weekly copy of the sheet is kept 7 days and then goes to the Drive trash, where it stays up to 30 days; so a deleted account's row can stand in such a copy for up to 37 days. The emails the developer gets about the sign-up, a fault and the deletion are kept in his mailbox, and he deletes them himself after the account is deleted. A message about a sign-up refused because the business number is not yet on the invited list reaches him with the name, the business number, the email and the phone, and he deletes it himself within 30 days.</li>
+<li>The sign-up details are kept as long as the account exists. Fault codes and the daily count of checks are kept 90 days, and are removed at once when the account is deleted. A weekly copy of the sheet is kept 7 days and then goes to the Drive trash, where it stays up to 30 days; it holds no sign-up details, phones or fault codes, and a blocked business number stays in it. The emails the developer gets about the sign-up, a fault and the deletion are kept in his mailbox, and he deletes them himself after the account is deleted. A message about a sign-up refused because the business number is not yet on the invited list reaches him with the name, the business number, the email and the phone, and he deletes it himself within 30 days.</li>
 </ul>
 <h2>9. Contact</h2>
 <p>The contact row in settings opens your own mail app with a message to the developer, with no files and no data of yours; under a fault note it adds only the fault's code to the subject. Nothing is sent until you send it from the mail app.</p>
